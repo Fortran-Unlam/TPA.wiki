@@ -2,6 +2,7 @@
 
 ## Opciones de ¿Como se maneja el mapa?
 -El mapa itera sobre las entidades que tiene y para decirles que se muevan, luego itera de nueva para fijarse si colisionan.
+
 -El mapa itera sobre las entidades movimiento y viendo si colisionan al mismo tiempo, creo que no conviene 
 
 ## Opciones para guardar las posiciones de las entidad del mapa:
